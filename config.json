@@ -1,0 +1,17 @@
+{
+  "mode": "god",
+  "interval": 10,
+  "api_url": "https://xrpl.whiterock.fi/api/tvl",
+  "api_key": "",
+  "wallets": [
+    {
+      "chain": "solana",
+      "private_key": "PASTE_SOL_PRIVATE_KEY"
+    }
+  ],
+  "alerts": {
+    "telegram_token": "PASTE_TELEGRAM_BOT_TOKEN",
+    "telegram_chat_id": "PASTE_CHAT_ID",
+    "email": "your@email.com"
+  }
+}
